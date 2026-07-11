@@ -1,0 +1,43 @@
+.Navbar{
+   /* border: 2px solid green; */
+   background-color: antiquewhite;
+   height: 100px;
+   
+   display: flex;
+   align-items: center;
+   justify-content: space-evenly;
+  
+}
+
+.logo{
+    font-size:35px ;
+    font-weight: bolder;
+    cursor: pointer;
+    color:rgb(60, 2, 91);
+}
+.containt{
+
+    width: 30%;
+}
+
+.Navbar ul li{
+    color: rgb(0, 0, 0);
+    list-style: none;
+    font-size: 30px;
+    font-weight: 400;
+    cursor: pointer;
+    
+    
+}
+
+.Navbar ul{
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+}
+
+li:hover{
+    scale: 1.2;
+    font-weight: 600;
+    color: rgb(63, 62, 62);
+}
